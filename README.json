@@ -1457,7 +1457,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:38:07.247Z",
+    "last_updated": "2026-11-29T10:40:17.561Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collections of awesome WezTerm plugins.",
@@ -1469,7 +1469,7 @@
       "open_issues": 8,
       "owner": "michaelbrusegard",
       "repo": "awesome-wezterm",
-      "stars": 796,
+      "stars": 795,
       "topics": [
         "awesome",
         "awesome-list",
