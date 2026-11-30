@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/wez/wezterm/main/assets/icon/wezterm-icon.svg" align="right" width="144" />
 
-> Collections of awesome WezTerm plugins. [Plugin Guide](https://github.com/wezterm/wezterm/blob/main/docs/config/plugins.md) ⭐ 29,732 | 🐛 2,001 | 🌐 Rust | 📅 2026-11-29. Found something cool? Please [contribute](CONTRIBUTING.md)!
+> Collections of awesome WezTerm plugins. [Plugin Guide](https://github.com/wezterm/wezterm/blob/main/docs/config/plugins.md) ⭐ 29,751 | 🐛 2,000 | 🌐 Rust | 📅 2026-11-30. Found something cool? Please [contribute](CONTRIBUTING.md)!
 
 [WezTerm](https://wezfurlong.org/wezterm/) is a powerful cross-platform terminal emulator and multiplexer written by [@wez](https://github.com/wez) and implemented in [Rust](https://www.rust-lang.org).
 
@@ -99,7 +99,7 @@ To enhance your WezTerm configuration experience:
 * [aureolebigben/wezterm-cmd-sender](https://github.com/aureolebigben/wezterm-cmd-sender) ⭐ 7 | 🐛 0 | 🌐 Lua | 📅 2026-04-19 - Send commands to multiple panes.
 * [quantonganh/quickselect.wezterm](https://github.com/quantonganh/quickselect.wezterm) ⭐ 7 | 🐛 0 | 🌐 Lua | 📅 2025-12-13 - Jump to the build error by opening them in Helix.
 * [sravioli/lantern.wz](https://github.com/sravioli/lantern.wz) ⭐ 5 | 🐛 0 | 🌐 Lua | 📅 2026-11-22 - Selector framework for colorschemes, fonts, GPU adapters, window appearance, and custom config presets.
-* [sravioli/warp.wz](https://github.com/sravioli/warp.wz) ⭐ 4 | 🐛 0 | 🌐 Lua | 📅 2026-11-22 - General-purpose utility library with string, table, list, path, and filesystem helpers.
+* [sravioli/warp.wz](https://github.com/sravioli/warp.wz) ⭐ 4 | 🐛 0 | 🌐 Lua | 📅 2026-11-30 - General-purpose utility library with string, table, list, path, and filesystem helpers.
 * [dfsramos/wezterm-sync](https://github.com/dfsramos/wezterm-sync) ⭐ 3 | 🐛 0 | 🌐 Lua | 📅 2026-05-11 - Sync your config across machines via a private GitHub Gist, with zero external dependencies.
 * [sravioli/memo.wz](https://github.com/sravioli/memo.wz) ⭐ 3 | 🐛 0 | 🌐 Lua | 📅 2026-11-17 - Memoization, caching, and persistent state management.
 * [sravioli/sigil.wz](https://github.com/sravioli/sigil.wz) ⭐ 3 | 🐛 0 | 🌐 Lua | 📅 2026-11-17 - Icon and identity-color registry for processes, tools, and UI labels.
@@ -110,4 +110,4 @@ To enhance your WezTerm configuration experience:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._

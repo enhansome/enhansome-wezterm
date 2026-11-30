@@ -1273,7 +1273,7 @@
             "id": 1189369925,
             "language": "Lua",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-22T22:55:40Z",
+            "last_commit": "2026-11-30T09:41:18Z",
             "open_issues": 0,
             "owner": "sravioli",
             "repo": "warp.wz",
@@ -1457,7 +1457,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T10:40:17.561Z",
+    "last_updated": "2026-11-30T11:54:19.853Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collections of awesome WezTerm plugins.",
@@ -1469,7 +1469,7 @@
       "open_issues": 8,
       "owner": "michaelbrusegard",
       "repo": "awesome-wezterm",
-      "stars": 795,
+      "stars": 796,
       "topics": [
         "awesome",
         "awesome-list",
