@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/wez/wezterm/main/assets/icon/wezterm-icon.svg" align="right" width="144" />
 
-> Collections of awesome WezTerm plugins. [Plugin Guide](https://github.com/wezterm/wezterm/blob/main/docs/config/plugins.md) ⭐ 29,751 | 🐛 2,000 | 🌐 Rust | 📅 2026-11-30. Found something cool? Please [contribute](CONTRIBUTING.md)!
+> Collections of awesome WezTerm plugins. [Plugin Guide](https://github.com/wezterm/wezterm/blob/main/docs/config/plugins.md) ⭐ 29,771 | 🐛 2,003 | 🌐 Rust | 📅 2026-11-30. Found something cool? Please [contribute](CONTRIBUTING.md)!
 
 [WezTerm](https://wezfurlong.org/wezterm/) is a powerful cross-platform terminal emulator and multiplexer written by [@wez](https://github.com/wez) and implemented in [Rust](https://www.rust-lang.org).
 
@@ -40,7 +40,7 @@ To enhance your WezTerm configuration experience:
 * [abidibo/wezterm-cmdpicker](https://github.com/abidibo/wezterm-cmdpicker) ⭐ 18 | 🐛 1 | 🌐 Lua | 📅 2026-05-25 - Add a command-palette-style fuzzy picker for keybindings. Press a trigger key to search and execute any keybinding — user-defined, config, or WezTerm defaults.
 * [sei40kr/wez-pain-control](https://github.com/sei40kr/wez-pain-control?tab=readme-ov-file) ⭐ 11 | 🐛 0 | 🌐 Lua | 📅 2023-11-21 - Pane control keybindings like tmux-pain-control.
 * [annie444/sync-panes.wez](https://github.com/annie444/sync-panes.wez) ⭐ 8 | 🐛 3 | 🌐 Lua | 📅 2026-07-09 - Mirrors your keystrokes to every pane in the active tab — the equivalent of tmux's `synchronize-panes`.
-* [sravioli/chord.wz](https://github.com/sravioli/chord.wz) ⭐ 6 | 🐛 0 | 🌐 Lua | 📅 2026-11-22 - Vim-style key notation, modal key tables, and hint bars.
+* [sravioli/chord.wz](https://github.com/sravioli/chord.wz) ⭐ 6 | 🐛 0 | 🌐 Lua | 📅 2026-11-30 - Vim-style key notation, modal key tables, and hint bars.
 * [selectnull/pinned-tabs.wezterm](https://github.com/selectnull/pinned-tabs.wezterm) ⭐ 4 | 🐛 0 | 🌐 Lua | 📅 2025-08-16 - Lets you assign a key binding to a specific tab.
 * [KawaiiSelbst/nu\_utf8\_hack.wez](https://github.com/KawaiiSelbst/nu_utf8_hack.wez) ⭐ 0 | 🐛 0 | 🌐 Lua | 📅 2026-10-26 - Rough hack for correct handling utf8 symbols with `SHIFT` key with `kitty-keyboard-protocol` for users of nushell.
 * [KawaiiSelbst/keys\_bypass.wez](https://github.com/KawaiiSelbst/keys_bypass.wez) ⭐ 0 | 🐛 0 | 🌐 Lua | 📅 2026-09-14 - Bypasses WezTerm shortcuts to send keys to the foreground process (e.g., Zellij or tmux).
@@ -51,13 +51,14 @@ To enhance your WezTerm configuration experience:
 
 ## Neovim
 
-* [mrjones2014/smart-splits.nvim](https://github.com/mrjones2014/smart-splits.nvim) ⭐ 1,758 | 🐛 0 | 🌐 Lua | 📅 2026-11-27 - Provides an addon for seamless pane navigation between Neovim and the WezTerm MUX.
+* [mrjones2014/smart-splits.nvim](https://github.com/mrjones2014/smart-splits.nvim) ⭐ 1,757 | 🐛 0 | 🌐 Lua | 📅 2026-11-27 - Provides an addon for seamless pane navigation between Neovim and the WezTerm MUX.
 * [winter-again/wezterm-config.nvim](https://github.com/winter-again/wezterm-config.nvim) ⭐ 73 | 🐛 2 | 🌐 Lua | 📅 2026-04-01 - Interact with the WezTerm configuration directly from Neovim.
 
 ## Panes
 
 * [ChrisGVE/pivot\_panes.wezterm](https://github.com/ChrisGVE/pivot_panes.wezterm) ⭐ 6 | 🐛 0 | 🌐 Lua | 📅 2026-03-06 - Toggle pane orientation between horizontal and vertical splits.
 * [bad-noodles/stack.wez](https://github.com/bad-noodles/stack.wez) ⭐ 2 | 🐛 0 | 🌐 Lua | 📅 2025-11-23 - Stacked pane mode, work with multiple panes but see only one at a time.
+* [agergec/panes-in-sync.wezterm](https://github.com/agergec/panes-in-sync.wezterm) ⭐ 0 | 🐛 0 | 🌐 Lua | 📅 2026-12-01 - Synchronized input to all panes of a tab, a pane mover, tmux-style layouts and gathering or disbanding tabs.
 
 ## Session
 
@@ -69,7 +70,8 @@ To enhance your WezTerm configuration experience:
 * [isseii10/workspace-picker.wezterm](https://github.com/isseii10/workspace-picker.wezterm) ⭐ 8 | 🐛 0 | 🌐 Lua | 📅 2026-05-17 - Workspace switcher with `zoxide` integration.
 * [ryanmsnyder/workspace-manager.wezterm](https://github.com/ryanmsnyder/workspace-manager.wezterm) ⭐ 8 | 🐛 5 | 🌐 Lua | 📅 2026-04-24 - Navigate projects effortlessly with smart workspace switching and keyboard-driven navigation.
 * [JuanraCM/wsinit.wezterm](https://github.com/JuanraCM/wsinit.wezterm) ⭐ 6 | 🐛 0 | 🌐 Lua | 📅 2026-03-02 - A simple and flexible way to manage and initialize workspace configurations.
-* [StephenGemin/resurrect.wezterm](https://github.com/StephenGemin/resurrect.wezterm) ⭐ 2 | 🐛 2 | 🌐 Lua | 📅 2026-07-14 - Save and restore the state of workspaces, windows, tabs and panes.
+* [StephenGemin/resurrect.wezterm](https://github.com/StephenGemin/resurrect.wezterm) ⭐ 3 | 🐛 2 | 🌐 Lua | 📅 2026-07-14 - Save and restore the state of workspaces, windows, tabs and panes.
+* [sravioli/harbor.wz](https://github.com/sravioli/harbor.wz) ⭐ 1 | 🐛 0 | 🌐 Lua | 📅 2026-11-30 - Workspace picker with session save and restore for tabs, windows, splits, and scrollback.
 * [srackham/tabsets.wezterm](https://github.com/srackham/tabsets.wezterm) ⭐ 0 | 🐛 0 | 🌐 Lua | 📅 2026-05-16 - Load, save, rename and delete named sets of tabs.
 
 ## Tab bar
@@ -80,6 +82,7 @@ To enhance your WezTerm configuration experience:
 * [pro-vi/wezterm-attention](https://github.com/pro-vi/wezterm-attention) ⭐ 27 | 🐛 1 | 🌐 Rust | 📅 2026-11-28 - Turns your tab bar into a notification system with colored tab indicators.
 * [yriveiro/wezterm-status](https://github.com/yriveiro/wezterm-status) ⭐ 26 | 🐛 0 | 🌐 Lua | 📅 2026-03-23 - Configurable status for the retro tab bar.
 * [rootiest/battery.wez](https://github.com/rootiest/battery.wez) ⭐ 10 | 🐛 0 | 🌐 Lua | 📅 2024-10-07 - A colorful and fancy battery component for the retro tab bar.
+* [sravioli/mosaic.wz](https://github.com/sravioli/mosaic.wz) ⭐ 1 | 🐛 0 | 🌐 Lua | 📅 2026-11-30 - Status bar engine that fits modules into the free tab bar columns, with eight presets.
 
 ## Themes
 
@@ -98,16 +101,19 @@ To enhance your WezTerm configuration experience:
 * [ChrisGVE/lib.wezterm](https://github.com/ChrisGVE/lib.wezterm) ⭐ 8 | 🐛 0 | 🌐 Lua | 📅 2026-05-26 - A library of common utility functions for plugin developers.
 * [aureolebigben/wezterm-cmd-sender](https://github.com/aureolebigben/wezterm-cmd-sender) ⭐ 7 | 🐛 0 | 🌐 Lua | 📅 2026-04-19 - Send commands to multiple panes.
 * [quantonganh/quickselect.wezterm](https://github.com/quantonganh/quickselect.wezterm) ⭐ 7 | 🐛 0 | 🌐 Lua | 📅 2025-12-13 - Jump to the build error by opening them in Helix.
-* [sravioli/lantern.wz](https://github.com/sravioli/lantern.wz) ⭐ 5 | 🐛 0 | 🌐 Lua | 📅 2026-11-22 - Selector framework for colorschemes, fonts, GPU adapters, window appearance, and custom config presets.
+* [sravioli/lantern.wz](https://github.com/sravioli/lantern.wz) ⭐ 5 | 🐛 0 | 🌐 Lua | 📅 2026-11-30 - Selector framework for colorschemes, fonts, GPU adapters, window appearance, and custom config presets.
 * [sravioli/warp.wz](https://github.com/sravioli/warp.wz) ⭐ 4 | 🐛 0 | 🌐 Lua | 📅 2026-11-30 - General-purpose utility library with string, table, list, path, and filesystem helpers.
 * [dfsramos/wezterm-sync](https://github.com/dfsramos/wezterm-sync) ⭐ 3 | 🐛 0 | 🌐 Lua | 📅 2026-05-11 - Sync your config across machines via a private GitHub Gist, with zero external dependencies.
-* [sravioli/memo.wz](https://github.com/sravioli/memo.wz) ⭐ 3 | 🐛 0 | 🌐 Lua | 📅 2026-11-17 - Memoization, caching, and persistent state management.
-* [sravioli/sigil.wz](https://github.com/sravioli/sigil.wz) ⭐ 3 | 🐛 0 | 🌐 Lua | 📅 2026-11-17 - Icon and identity-color registry for processes, tools, and UI labels.
+* [sravioli/memo.wz](https://github.com/sravioli/memo.wz) ⭐ 3 | 🐛 0 | 🌐 Lua | 📅 2026-11-30 - Memoization, caching, and persistent state management.
+* [sravioli/sigil.wz](https://github.com/sravioli/sigil.wz) ⭐ 3 | 🐛 0 | 🌐 Lua | 📅 2026-11-30 - Icon and identity-color registry for processes, tools, and UI labels.
 * [sravioli/log.wz](https://github.com/sravioli/log.wz) ⚠️ Archived - Tagged logging library with pluggable sinks and severity thresholds.
 * [sravioli/ribbon.wz](https://github.com/sravioli/ribbon.wz) ⚠️ Archived - Builds styled text segments for status bars, tab titles, and selector previews.
 * [btrachey/wezterm-replay](https://github.com/btrachey/wezterm-replay) ⭐ 2 | 🐛 0 | 🌐 Lua | 📅 2025-09-18 - Parse command output and get URLs, shell commands, etc. pasted into your next prompt.
+* [sravioli/stargaze.wz](https://github.com/sravioli/stargaze.wz) ⭐ 1 | 🐛 0 | 🌐 Lua | 📅 2026-11-30 - Stars the GitHub repositories of your installed plugins.
+* [sravioli/warden.wz](https://github.com/sravioli/warden.wz) ⭐ 1 | 🐛 0 | 🌐 Lua | 📅 2026-11-30 - Schema validation and normalization for configuration tables.
+* [sravioli/beacon.wz](https://github.com/sravioli/beacon.wz) ⭐ 0 | 🐛 0 | 🌐 Lua | 📅 2026-11-30 - Non-blocking update notifications for Git-tracked configurations.
 * [lilaqua/tunicodes](https://gitlab.com/lilaqua/tunicodes) - Insert Unicode characters via their codepoints.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._

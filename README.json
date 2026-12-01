@@ -298,7 +298,7 @@
             "id": 1233289215,
             "language": "Lua",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-22T23:05:19Z",
+            "last_commit": "2026-11-30T14:46:40Z",
             "open_issues": 0,
             "owner": "sravioli",
             "repo": "chord.wz",
@@ -409,7 +409,7 @@
             "open_issues": 0,
             "owner": "smart-splits-nvim",
             "repo": "smart-splits.nvim",
-            "stars": 1758,
+            "stars": 1757,
             "topics": [
               "multiplexer",
               "mux",
@@ -498,6 +498,32 @@
             "topics": []
           },
           "first_seen": "2026-08-28T14:25:40.908Z"
+        },
+        {
+          "node_type": "item",
+          "title": "agergec/panes-in-sync.wezterm",
+          "description": "Synchronized input to all panes of a tab, a pane mover, tmux-style layouts and gathering or disbanding tabs.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "WezTerm plugin: synchronized input per tab (MultiExec / tmux synchronize-panes), pane mover, tmux-style layouts, gather/disband tabs. Works with non-US keyboard layouts.",
+            "homepage": null,
+            "id": 1475010860,
+            "language": "Lua",
+            "license": "MIT",
+            "last_commit": "2026-12-01T02:16:25Z",
+            "open_issues": 0,
+            "owner": "agergec",
+            "repo": "panes-in-sync.wezterm",
+            "stars": 0,
+            "topics": [
+              "lua",
+              "tmux",
+              "wezterm",
+              "wezterm-plugin"
+            ]
+          },
+          "first_seen": "2026-12-01T19:34:32.377Z"
         }
       ],
       "title": "Panes"
@@ -722,7 +748,7 @@
             "open_issues": 2,
             "owner": "StephenGemin",
             "repo": "resurrect.wezterm",
-            "stars": 2,
+            "stars": 3,
             "topics": [
               "layout",
               "panes",
@@ -740,6 +766,38 @@
             ]
           },
           "first_seen": "2026-08-28T14:25:40.908Z"
+        },
+        {
+          "node_type": "item",
+          "title": "sravioli/harbor.wz",
+          "description": "Workspace picker with session save and restore for tabs, windows, splits, and scrollback.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "⚓ Workspace picker and session save/restore for WezTerm: tabs, windows, splits, scrollback.",
+            "homepage": null,
+            "id": 1425820621,
+            "language": "Lua",
+            "license": "GPL-2.0",
+            "last_commit": "2026-11-30T14:46:42Z",
+            "open_issues": 0,
+            "owner": "sravioli",
+            "repo": "harbor.wz",
+            "stars": 1,
+            "topics": [
+              "lua",
+              "session-manager",
+              "session-restore",
+              "sessionizer",
+              "terminal",
+              "wezterm",
+              "wezterm-plugin",
+              "workspace",
+              "workspace-manager",
+              "zoxide"
+            ]
+          },
+          "first_seen": "2026-12-01T19:34:32.377Z"
         },
         {
           "node_type": "item",
@@ -919,6 +977,36 @@
             "topics": []
           },
           "first_seen": "2026-08-28T14:25:40.908Z"
+        },
+        {
+          "node_type": "item",
+          "title": "sravioli/mosaic.wz",
+          "description": "Status bar engine that fits modules into the free tab bar columns, with eight presets.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "🧩 Modular status bar engine with presets for WezTerm",
+            "homepage": null,
+            "id": 1459085738,
+            "language": "Lua",
+            "license": "GPL-2.0",
+            "last_commit": "2026-11-30T14:46:53Z",
+            "open_issues": 0,
+            "owner": "sravioli",
+            "repo": "mosaic.wz",
+            "stars": 1,
+            "topics": [
+              "lua",
+              "lua-plugin",
+              "status-bar",
+              "statusline",
+              "tabline",
+              "terminal",
+              "wezterm",
+              "wezterm-plugin"
+            ]
+          },
+          "first_seen": "2026-12-01T19:34:32.377Z"
         }
       ],
       "title": "Tab bar"
@@ -1243,7 +1331,7 @@
             "id": 1198806635,
             "language": "Lua",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-22T23:05:11Z",
+            "last_commit": "2026-11-30T14:46:47Z",
             "open_issues": 0,
             "owner": "sravioli",
             "repo": "lantern.wz",
@@ -1273,7 +1361,7 @@
             "id": 1189369925,
             "language": "Lua",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-30T09:41:18Z",
+            "last_commit": "2026-11-30T14:33:16Z",
             "open_issues": 0,
             "owner": "sravioli",
             "repo": "warp.wz",
@@ -1324,7 +1412,7 @@
             "id": 1186343024,
             "language": "Lua",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-17T13:05:49Z",
+            "last_commit": "2026-11-30T14:46:50Z",
             "open_issues": 0,
             "owner": "sravioli",
             "repo": "memo.wz",
@@ -1353,7 +1441,7 @@
             "id": 1233325472,
             "language": "Lua",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-17T15:31:56Z",
+            "last_commit": "2026-11-30T14:46:56Z",
             "open_issues": 0,
             "owner": "sravioli",
             "repo": "sigil.wz",
@@ -1451,13 +1539,114 @@
             "topics": []
           },
           "first_seen": "2026-08-28T14:25:40.908Z"
+        },
+        {
+          "node_type": "item",
+          "title": "sravioli/stargaze.wz",
+          "description": "Stars the GitHub repositories of your installed plugins.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "⭐ Star the WezTerm plugins you use, automatically",
+            "homepage": null,
+            "id": 1460342916,
+            "language": "Lua",
+            "license": "GPL-2.0",
+            "last_commit": "2026-11-30T14:46:58Z",
+            "open_issues": 0,
+            "owner": "sravioli",
+            "repo": "stargaze.wz",
+            "stars": 1,
+            "topics": [
+              "dotfiles",
+              "github",
+              "github-cli",
+              "github-stars",
+              "lua",
+              "plugin",
+              "star",
+              "terminal",
+              "wezterm",
+              "wezterm-plugin"
+            ]
+          },
+          "first_seen": "2026-12-01T19:34:32.377Z"
+        },
+        {
+          "node_type": "item",
+          "title": "sravioli/warden.wz",
+          "description": "Schema validation and normalization for configuration tables.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "🛡️ Schema validation for WezTerm plugins and configuration tables.",
+            "homepage": null,
+            "id": 1235661306,
+            "language": "Lua",
+            "license": "GPL-2.0",
+            "last_commit": "2026-11-30T14:47:01Z",
+            "open_issues": 0,
+            "owner": "sravioli",
+            "repo": "warden.wz",
+            "stars": 1,
+            "topics": [
+              "config",
+              "configuration",
+              "developer-tool",
+              "developer-tooling",
+              "developer-tools",
+              "lua",
+              "luajit",
+              "schema-validation",
+              "validation",
+              "validation-engine",
+              "validation-library",
+              "wezterm-lua",
+              "wezterm-plugin",
+              "wezterrm"
+            ]
+          },
+          "first_seen": "2026-12-01T19:34:32.377Z"
+        },
+        {
+          "node_type": "item",
+          "title": "sravioli/beacon.wz",
+          "description": "Non-blocking update notifications for Git-tracked configurations.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "🚨 Non-blocking update notifications for your WezTerm config",
+            "homepage": null,
+            "id": 1425649333,
+            "language": "Lua",
+            "license": "GPL-2.0",
+            "last_commit": "2026-11-30T14:46:37Z",
+            "open_issues": 0,
+            "owner": "sravioli",
+            "repo": "beacon.wz",
+            "stars": 0,
+            "topics": [
+              "configuration",
+              "dotfiles",
+              "git",
+              "github-releases",
+              "lua",
+              "notifications",
+              "terminal",
+              "toast-notifications",
+              "update-checker",
+              "wezterm",
+              "wezterm-plugin"
+            ]
+          },
+          "first_seen": "2026-12-01T19:34:32.377Z"
         }
       ],
       "title": "Utility"
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T11:54:19.853Z",
+    "last_updated": "2026-12-01T19:34:32.377Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collections of awesome WezTerm plugins.",
@@ -1465,11 +1654,11 @@
       "id": 853943536,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-10-12T19:30:58Z",
-      "open_issues": 8,
+      "last_commit": "2026-12-01T00:40:15Z",
+      "open_issues": 1,
       "owner": "michaelbrusegard",
       "repo": "awesome-wezterm",
-      "stars": 796,
+      "stars": 797,
       "topics": [
         "awesome",
         "awesome-list",
@@ -1479,7 +1668,7 @@
         "wezterm-plugin"
       ]
     },
-    "original_repository_sha": "ea72a5ffc2055ce6b3e39ce556d12ad838e2c5b4",
+    "original_repository_sha": "7b9af34ffe434a87ab082c5bbb3643cbd449b511",
     "enhanced_repository": "enhansome/enhansome-wezterm",
     "enhanced_repository_description": null,
     "title": "Awesome WezTerm with stars"
