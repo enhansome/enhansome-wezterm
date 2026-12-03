@@ -473,7 +473,7 @@
             "open_issues": 0,
             "owner": "ChrisGVE",
             "repo": "pivot_panes.wezterm",
-            "stars": 6,
+            "stars": 7,
             "topics": []
           },
           "first_seen": "2026-08-28T14:25:40.908Z"
@@ -923,7 +923,7 @@
             "id": 1186556139,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-28T03:40:03Z",
+            "last_commit": "2026-12-02T09:48:23Z",
             "open_issues": 1,
             "owner": "pro-vi",
             "repo": "wezterm-attention",
@@ -1646,7 +1646,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:34:32.377Z",
+    "last_updated": "2026-12-03T00:42:41.870Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collections of awesome WezTerm plugins.",
